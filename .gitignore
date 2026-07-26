@@ -1,0 +1,39 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+
+# dbt build artifacts / dependencies
+target/
+dbt_packages/
+dbt_internal_packages/
+
+# Airflow / Astro local secrets and runtime files
+.env
+airflow_settings.yaml
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+webserver_config.py
+.astro/standalone/
+.astro/*.local.yml
+.astro/*.local.yaml
+
+# Secrets / keys — never commit these
+*.p8
+*.pem
+*.key
+include/snowflake_key.p8
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Claude Code local (personal, machine-specific) settings
+.claude/settings.local.json
